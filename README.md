@@ -1,12 +1,12 @@
-## Hola , soy Jorge
+## Hola, soy Jorge
 
 Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <p align="center">
-  <img src="./assets/languages.svg" width="390" alt="Lenguajes más usados en mis repositorios públicos" />
+  <img src="./assets/languages.svg" width="390" alt="Tecnologías de desarrollo web" />
 </p>
 
-<img align="right" src="./assets/coder.svg" width="130" alt="Programador con capucha e iniciales ER" />
+<img align="right" src="./assets/coder.svg" width="130" alt="Ilustración de un programador con las iniciales ER" />
 
 ### Mi stack
 
@@ -26,18 +26,9 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-contribution-graph.svg" />
-  <img src="./assets/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man animado recorriendo mi calendario de contribuciones de GitHub" />
+  <img src="./assets/pacman-contribution-graph-dark.svg" width="100%" alt="Ilustración de Pac-Man sobre una cuadrícula de píxeles" />
 </picture>
 
 <br />
 
-<p align="center">
-  </a>
-</p>
-
-
-
 Aplicación web para una papelería: catálogo, carrito, favoritos, pedidos e inventario. Proyecto universitario en equipo con **React + Vite**, una **API Express** y **SQLite**.
-)
-
-</details>
